@@ -6,7 +6,13 @@ interface SectionHeadingProps {
   level?: 'h1' | 'h2'
 }
 
-function SectionHeading({ eyebrow, title, emphasis, description, level = 'h2' }: SectionHeadingProps) {
+function SectionHeading({
+  eyebrow,
+  title,
+  emphasis,
+  description,
+  level = 'h2',
+}: SectionHeadingProps) {
   const Heading = level
 
   return (
