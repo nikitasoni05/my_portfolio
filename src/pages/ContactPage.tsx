@@ -109,7 +109,7 @@ function ContactPage() {
 
             <div className="flex flex-col gap-2">
               <label className="text-xs font-bold text-gray-400">Message</label>
-              <textarea rows="5" placeholder="Tell me about your project or idea..." className="bg-[#0F172A] border border-white/5 rounded-lg p-3 text-sm text-white placeholder-gray-600 focus:outline-none focus:border-[#06B6D4] transition resize-none"></textarea>
+              <textarea rows={5} placeholder="Tell me about your project or idea..." className="bg-[#0F172A] border border-white/5 rounded-lg p-3 text-sm text-white placeholder-gray-600 focus:outline-none focus:border-[#06B6D4] transition resize-none"></textarea>
             </div>
 
             <button type="submit" className="mt-2 w-full bg-[#06B6D4] hover:bg-[#0891B2] text-[#0B0F19] font-bold py-3.5 rounded-lg flex items-center justify-center gap-2 transition duration-300">

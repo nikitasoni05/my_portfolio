@@ -1,4 +1,3 @@
-import SectionHeading from '../components/portfolio/SectionHeading'
 import { education } from '../data/education'
 
 function EducationPage() {
@@ -34,7 +33,7 @@ function EducationPage() {
 
         {/* Side-by-Side Education Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
-          {education.map((item, index) => (
+          {education.map((item) => (
             <article 
               key={item.qualification} 
               className="group relative flex flex-col justify-between p-6 md:p-8 bg-[#1E293B] rounded-2xl border border-white/5 hover:border-[#06B6D4]/50 hover:bg-[#1E293B]/80 transition-all duration-300 shadow-lg hover:-translate-y-1"

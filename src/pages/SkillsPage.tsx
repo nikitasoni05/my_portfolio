@@ -1,4 +1,3 @@
-import SectionHeading from '../components/portfolio/SectionHeading'
 import SkillsGrid from '../components/portfolio/SkillsGrid'
 
 function SkillsPage() {
