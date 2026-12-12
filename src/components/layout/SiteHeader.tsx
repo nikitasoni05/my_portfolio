@@ -10,20 +10,23 @@ function SiteHeader() {
     // Purana 'site-header' class, background wapas aayega
     <header className="site-header">
       
-      {/* Logo Section */}
-      <Link className="wordmark" to="/" aria-label="Nikita Soni, home" onClick={closeMenu}>
-        <span className="wordmark-mark">
-          N<span style={{ color: '#06B6D4' }}>.</span>
-        </span>
-        <span className="wordmark-name flex flex-col">
-          {/* NIKITA SONI ka font bada kar diya (text-[15px]) */}
-          <span className="text-[15px] font-bold tracking-wider leading-none">
+          {/* Logo Section */}
+      <Link 
+        className="flex-shrink-0 hover:scale-105 transition-transform duration-200 select-none group" 
+        to="/" 
+        aria-label="Nikita Soni, home" 
+        onClick={closeMenu}
+      >
+        <div className="text-2xl font-black tracking-tight flex flex-col" style={{ fontFamily: 'var(--font)' }}>
+          {/* Gradient Text Effect (g-text class jaisa) */}
+          <span className="bg-gradient-to-r from-[#06B6D4] to-[#8B5CF6] bg-clip-text text-transparent">
             NIKITA SONI
           </span>
-          <small className="text-[9px] text-gray-400 font-semibold tracking-[0.2em] mt-1">
+          {/* Agar aapko subtitle chahiye to ye rahega, warna is line ko hata sakte ho */}
+          <small className="text-[9px] text-gray-400 font-semibold tracking-[0.2em] mt-0.5">
             FRONTEND DEVELOPER
           </small>
-        </span>
+        </div>
       </Link>
 
       <button

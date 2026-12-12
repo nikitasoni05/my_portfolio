@@ -120,17 +120,7 @@ function ContactPage() {
         </div>
       </div>
 
-      {/* Footer */}
-      <footer className="max-w-7xl mx-auto px-8 py-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-500 mt-12">
-        <div>
-          <span className="text-white font-bold text-lg block mb-1">NIKITA SONI</span>
-          Frontend Developer
-        </div>
-        <div className="text-right">
-          <p>© 2026 Nikita Soni. All rights reserved.</p>
-          <p className="flex items-center md:justify-end gap-1 mt-1">Built with <span className="text-red-500">♥</span> and lots of coffee</p>
-        </div>
-      </footer>
+     
 
     </section>
   )

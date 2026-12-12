@@ -16,7 +16,7 @@ function HomePage() {
         
         {/* LEFT SIDE: Text and Title */}
         <div className="hero-copy relative z-[1] py-4 pb-[34px] max-[640px]:p-0">
-          <div className="availability inline-flex items-center gap-[9px] font-mono text-[9px] font-medium tracking-[0.1em]">
+          <div className="availability inline-flex items-center gap-[9px] font-mono text-[12px] font-medium tracking-[0.1em]">
             <span className="status-dot" /> HELLO, I’M NIKITA SONI
           </div>
           <h1 className="mt-7 mb-6 -ml-[5px] font-serif text-[clamp(63px,7.3vw,99px)] font-medium leading-[0.91] tracking-[-0.075em] max-[900px]:text-[clamp(62px,9vw,82px)] max-[640px]:mt-6 max-[640px]:mb-[19px] max-[640px]:-ml-0.5 max-[640px]:text-[clamp(63px,15vw,90px)] min-[1500px]:text-[105px]">
