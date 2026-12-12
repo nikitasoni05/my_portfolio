@@ -41,7 +41,6 @@ function SiteFooter() {
         </div>
 
         {/* Divider Line */}
-        <div className="h-px w-full bg-white/5"></div>
 
         {/* Bottom Section: Copyright & Back to Top */}
         <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-500">

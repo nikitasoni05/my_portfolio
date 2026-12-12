@@ -2638,5 +2638,22 @@ button {
   .skills-grid { grid-template-columns: 1fr; }
   .skill-group { min-height: 0; padding: 20px; }
 }
+.premium-card-border {
+  position: relative;
+  background: #0a0b14;
+  border-radius: 1rem;
+}
+.premium-card-border::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 1rem;
+  padding: 1px;
+  background: linear-gradient(135deg, rgba(139,92,246,0.6), rgba(6,182,212,0.4));
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
 
 }
