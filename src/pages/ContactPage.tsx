@@ -11,12 +11,12 @@ function ContactPage() {
         <div className="flex flex-col gap-8 pt-8">
           
           <div className="flex items-center gap-4">
-            <div className="h-[2px] w-8 bg-[#06B6D4]"></div>
-            <span className="text-[#06B6D4] text-xs font-bold tracking-[0.2em] uppercase">Get In Touch</span>
+            <div className="h-[2px] w-8 bg-purple-400"></div>
+            <span className="text-purple-400 text-xs font-bold tracking-[0.2em] uppercase">Get In Touch</span>
           </div>
 
           <h1 className="text-5xl md:text-6xl font-bold leading-[1.1] text-white">
-            Let's Work <br /> Together
+            Let's Work <br /> <span className="font-serif font-medium italic text-purple-400">Together</span>
           </h1>
 
           <p className="text-gray-400 text-lg leading-relaxed max-w-md">
@@ -87,7 +87,7 @@ function ContactPage() {
 
         {/* Right Side: Form Box */}
         <div className="bg-[#1E293B] rounded-2xl p-8 md:p-10 shadow-xl border border-white/5">
-          <h2 className="text-2xl font-bold text-white mb-6">Send a Message</h2>
+          <h2 className="text-2xl font-bold text-white mb-6">Send a <span className="font-serif font-medium italic text-purple-400">Message</span></h2>
           
           <form className="flex flex-col gap-5" onSubmit={(e) => e.preventDefault()}>
             

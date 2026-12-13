@@ -7,7 +7,7 @@ function ApproachSection() {
       {/* Background Subtle Glow — content ke peeche */}
       <div
         aria-hidden="true"
-        className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-[#06B6D4]/5 blur-[120px] rounded-full pointer-events-none -z-10"
+        className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-purple-500/10 blur-[120px] rounded-full pointer-events-none -z-10"
       ></div>
 
       <div className="max-w-7xl mx-auto px-6 md:px-8 relative z-10">
@@ -17,8 +17,8 @@ function ApproachSection() {
 
           {/* Eyebrow */}
           <div className="flex items-center justify-center gap-3">
-            <span className="text-[#06B6D4] text-lg">✳</span>
-            <span className="text-[#06B6D4] text-xs font-bold tracking-[0.2em] uppercase">
+            <span className="text-purple-400 text-lg">✳</span>
+            <span className="text-purple-400 text-xs font-bold tracking-[0.2em] uppercase">
               How I approach development
             </span>
           </div>
@@ -26,7 +26,7 @@ function ApproachSection() {
           {/* Main Heading — nowrap hata diya, mobile pe wrap hoga */}
           <h2 className="text-4xl md:text-5xl lg:text-[56px] font-bold text-white leading-tight">
             Clear interfaces.{' '}
-            <span className="text-[#06B6D4] italic font-serif font-medium ml-2">
+            <span className="text-purple-400 italic font-serif font-medium ml-2">
               Reliable builds.
             </span>
           </h2>
@@ -53,7 +53,7 @@ function ApproachSection() {
               <span key={skill} className="flex items-center gap-x-3">
                 <span className="hover:text-white transition-colors cursor-default">{skill}</span>
                 {index !== array.length - 1 && (
-                  <span className="text-[#06B6D4] text-xs md:text-sm">✳</span>
+                  <span className="text-purple-400 text-xs md:text-sm">✳</span>
                 )}
               </span>
             ))}

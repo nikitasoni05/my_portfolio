@@ -7,7 +7,7 @@ function EducationPage() {
       {/* Background Subtle Glow — content ke peeche */}
       <div
         aria-hidden="true"
-        className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-[#06B6D4]/5 blur-[120px] rounded-full pointer-events-none -z-10"
+        className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-purple-500/10 blur-[120px] rounded-full pointer-events-none -z-10"
       ></div>
 
       <div className="max-w-6xl mx-auto px-6 md:px-8 relative z-10">
@@ -17,15 +17,15 @@ function EducationPage() {
 
           {/* Eyebrow */}
           <div className="flex items-center justify-center gap-3">
-            <span className="text-[#06B6D4] text-lg">✳</span>
-            <span className="text-[#06B6D4] text-xs font-bold tracking-[0.2em] uppercase">
+            <span className="text-purple-400 text-lg">✳</span>
+            <span className="text-purple-400 text-xs font-bold tracking-[0.2em] uppercase">
               Education & Certifications
             </span>
           </div>
 
           {/* Main Heading */}
           <h2 className="text-4xl md:text-5xl lg:text-[56px] font-bold text-white leading-tight">
-            Learning <span className="text-[#06B6D4] italic font-serif font-medium">by doing</span>
+            Learning <span className="text-purple-400 italic font-serif font-medium">by doing</span>
           </h2>
 
           {/* Description */}
@@ -39,17 +39,17 @@ function EducationPage() {
           {education.map((item) => (
             <article
               key={item.qualification}
-              className="group relative z-10 flex flex-col justify-between p-6 md:p-8 bg-[#1E293B] rounded-2xl border border-white/5 hover:border-[#06B6D4]/50 hover:bg-[#1E293B]/80 transition-all duration-300 shadow-lg hover:-translate-y-1"
+              className="group relative z-10 flex flex-col justify-between p-6 md:p-8 bg-[#17152A] rounded-2xl border border-white/5 hover:border-purple-400/50 hover:bg-[#211B36] transition-all duration-300 shadow-lg hover:-translate-y-1"
             >
               <div className="flex flex-col gap-4">
                 {/* Period Badge */}
-                <span className="inline-block w-fit px-3 py-1 bg-[#0B0F19] text-[#06B6D4] text-xs font-bold tracking-wider rounded-md border border-white/5">
+                <span className="inline-block w-fit px-3 py-1 bg-[#0B0F19] text-purple-300 text-xs font-bold tracking-wider rounded-md border border-purple-400/20">
                   {item.period}
                 </span>
 
                 {/* Details */}
                 <div className="flex flex-col gap-2">
-                  <h3 className="text-lg md:text-xl font-bold text-white group-hover:text-[#06B6D4] transition-colors leading-snug">
+                  <h3 className="text-lg md:text-xl font-bold text-white group-hover:text-purple-400 transition-colors leading-snug">
                     {item.qualification}
                   </h3>
                   <p className="text-gray-400 text-sm">
@@ -62,11 +62,11 @@ function EducationPage() {
         </div>
 
         {/* Certificate Note */}
-        <div className="relative z-10 mt-12 bg-[#1E293B] border border-white/5 rounded-2xl p-6 md:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 hover:border-[#06B6D4]/30 transition-colors">
+        <div className="relative z-10 mt-12 bg-[#17152A] border border-white/5 rounded-2xl p-6 md:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 hover:border-purple-400/30 transition-colors">
           <div className="flex flex-col gap-2">
             <div className="flex items-center gap-2">
-              <span className="text-[#06B6D4]">✳</span>
-              <span className="text-xs font-bold tracking-[0.2em] text-[#06B6D4] uppercase">
+              <span className="text-purple-400">✳</span>
+              <span className="text-xs font-bold tracking-[0.2em] text-purple-400 uppercase">
                 Certificates
               </span>
             </div>

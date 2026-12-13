@@ -8,8 +8,8 @@ function AboutPage() {
         
         {/* Top Label */}
         <div className="flex items-center gap-4 mb-12">
-          <div className="h-[2px] w-8 bg-[#06B6D4]"></div>
-          <span className="text-[#06B6D4] text-xs font-bold tracking-[0.2em] uppercase">About Nikita Soni</span>
+          <div className="h-[2px] w-8 bg-purple-400"></div>
+          <span className="text-purple-400 text-xs font-bold tracking-[0.2em] uppercase">About Nikita Soni</span>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-[0.85fr_1.15fr] gap-16 lg:gap-20 items-start">
@@ -19,7 +19,7 @@ function AboutPage() {
             <h1 className="text-5xl md:text-6xl lg:text-[64px] font-bold leading-[1.05] text-white">
               Frontend<br />
               developer<br />
-              <span className="text-[#06B6D4] italic font-serif">by practice.</span>
+              <span className="text-purple-400 italic font-serif">by practice.</span>
             </h1>
             
             {/* Stamp / Badge */}
@@ -33,7 +33,7 @@ function AboutPage() {
           {/* Right Column: Description & Links */}
           <div className="flex flex-col gap-8 pt-2">
             <h2 className="text-3xl md:text-4xl font-bold leading-[1.2] text-white">
-              Building useful interfaces with <span className="text-[#06B6D4]">React</span> and a strong foundation in data.
+              Building useful interfaces with <span className="text-purple-400">React</span> and a strong foundation in data.
             </h2>
             
             <div className="flex flex-col gap-6 text-gray-400 text-[15px] leading-relaxed">
