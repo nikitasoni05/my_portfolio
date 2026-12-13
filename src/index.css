@@ -406,10 +406,8 @@ button {
   .site-footer > span:nth-child(2) { display: none; }
 }
 
-@media (max-width: 640px) {
-  .section-wrap { width: calc(100% - 40px); }
-  .site-header { width: 100%; min-height: 68px; padding-inline: 18px; }
-  .wordmark-mark { font-size: 36px; }
+@media (max-width: 760px) {
+  .site-header { min-height: 68px; padding-inline: 20px; }
   .menu-toggle {
     width: 42px;
     height: 42px;
@@ -433,8 +431,8 @@ button {
   .main-nav {
     position: absolute;
     top: calc(100% + 1px);
-    left: -18px;
-    right: -18px;
+    left: -20px;
+    right: -20px;
     display: none;
     align-items: stretch;
     gap: 0;
@@ -444,7 +442,17 @@ button {
   }
   .main-nav.is-open { display: flex; flex-direction: column; }
   .main-nav a { padding: 14px 0; border-bottom: 1px solid var(--line); }
-  .main-nav .nav-contact { align-self: start; margin-top: 13px; padding: 11px 16px; border: 1px solid #9a6bff; }
+  .main-nav .nav-contact {
+    align-self: start;
+    margin: 13px 0 0;
+    padding: 11px 16px;
+    border: 1px solid #9a6bff;
+  }
+}
+
+@media (max-width: 640px) {
+  .section-wrap { width: calc(100% - 40px); }
+  .wordmark-mark { font-size: 36px; }
   .work-section { padding-top: 78px; padding-bottom: 80px; }
   .section-heading { align-items: start; flex-direction: column; gap: 14px; margin-bottom: 30px; }
   .section-heading h1,
