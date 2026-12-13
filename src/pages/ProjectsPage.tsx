@@ -1,5 +1,4 @@
 import { Link } from 'react-router-dom'
-import ArrowIcon from '../components/ui/ArrowIcon'
 import { projects } from '../data/projects'
 import type { Project, ProjectTone } from '../types/project'
 
