@@ -90,16 +90,18 @@ function SiteHeader() {
         </NavLink>
         
         {/* Contact Button: Hover pe Purple bg, Purple Box, White Text */}
-        <NavLink 
-          className={({ isActive }) => `nav-contact ml-4 px-5 py-2.5 rounded-lg text-[13px] font-bold tracking-wider uppercase transition-all duration-300 flex items-center gap-2 
-          ${isActive 
-            ? 'bg-[#8B5CF6] text-white border border-[#8B5CF6] shadow-[0_0_15px_rgba(139,92,246,0.5)]' 
-            : 'bg-[#1E293B] text-white border border-white/5 hover:bg-[#8B5CF6] hover:border-[#8B5CF6] hover:shadow-[0_0_15px_rgba(139,92,246,0.5)] hover:text-white'}`}
-          to="/contact" 
-          onClick={closeMenu}
-        >
-          Contact <ArrowIcon diagonal />
-        </NavLink>
+       
+<NavLink
+  className={({ isActive }) => `nav-contact ml-4 px-5 py-2.5 rounded-lg text-[13px] font-bold tracking-wider uppercase transition-all duration-300 flex items-center gap-2 text-white border border-transparent
+  ${isActive
+    ? 'bg-gradient-to-r from-[#8B5CF6] to-[#06B6D4] shadow-[0_0_18px_rgba(139,92,246,0.4)]'
+    : 'bg-gradient-to-r from-[#8B5CF6] to-[#06B6D4] hover:shadow-[0_0_20px_rgba(139,92,246,0.6)] hover:-translate-y-0.5'}`}
+  to="/contact"
+  onClick={closeMenu}
+>
+  Contact <ArrowIcon diagonal />
+</NavLink>
+
       </nav>
     </header>
   )
